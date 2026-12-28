@@ -1,5 +1,5 @@
 ---
-Anterior:
+Anterior: "[[Lucas 24 53]]"
 Próximo: "[[João 1 2]]"
 Adicionado: 2026-12-16
 Links Completos: true

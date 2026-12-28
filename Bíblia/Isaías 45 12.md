@@ -1,6 +1,6 @@
 ---
-Anterior:
-Próximo:
+Anterior: "[[Isaías 45 11]]"
+Próximo: "[[Isaías 45 13]]"
 Adicionado: 2026-12-16
 Links Completos: true
 ---

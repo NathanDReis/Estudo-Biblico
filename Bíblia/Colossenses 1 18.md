@@ -1,6 +1,6 @@
 ---
-Anterior:
-Próximo:
+Anterior: "[[Colossenses 1 17]]"
+Próximo: "[[Colossenses 1 19]]"
 Adicionado: 2026-12-25
 ---
 # Versões

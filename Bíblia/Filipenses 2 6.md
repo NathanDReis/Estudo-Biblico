@@ -1,6 +1,6 @@
 ---
-Anterior:
-Próximo:
+Anterior: "[[Filipenses 2 5]]"
+Próximo: "[[Filipenses 2 7]]"
 Adicionado: 2026-12-25
 ---
 # Versões

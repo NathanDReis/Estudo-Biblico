@@ -1,6 +1,6 @@
 ---
-Anterior:
-Próximo:
+Anterior: "[[Apocalipse 19 12]]"
+Próximo: "[[Apocalipse 19 14]]"
 Adicionado: 2026-12-25
 Links Completos:
 ---

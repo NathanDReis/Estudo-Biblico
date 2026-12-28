@@ -1,6 +1,6 @@
 ---
 Anterior: "[[João 1 4]]"
-Próximo:
+Próximo: "[[João 1 6]]"
 Adicionado: 2026-12-25
 ---
 # Versões

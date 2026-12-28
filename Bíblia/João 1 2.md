@@ -10,4 +10,6 @@ Adicionado: 2026-12-16
 
 # Links
 
-- 
+- [[João 8 38]]
+- [[João 17 5]]
+- [[Atos 26 4]]

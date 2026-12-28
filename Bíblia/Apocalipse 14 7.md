@@ -1,6 +1,6 @@
 ---
-Anterior:
-Próximo:
+Anterior: "[[Apocalipse 14 6]]"
+Próximo: "[[Apocalipse 14 8]]"
 Adicionado: 2026-12-25
 ---
 # Versões
