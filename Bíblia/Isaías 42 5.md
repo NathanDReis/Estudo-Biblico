@@ -2,6 +2,7 @@
 Anterior: "[[Isaías 44 24]]"
 Próximo: "[[Isaías 42 6]]"
 Adicionado: 2026-12-16
+Links Completos: true
 ---
 # Versões
 
@@ -10,4 +11,4 @@ Adicionado: 2026-12-16
 
 # Links
 
-- 
+- [[Atos 17 25]]

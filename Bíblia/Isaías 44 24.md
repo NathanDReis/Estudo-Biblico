@@ -2,6 +2,7 @@
 Anterior: "[[Isaías 44 23]]"
 Próximo: "[[Isaías 44 25]]"
 Adicionado: 2026-12-16
+Links Completos: true
 ---
 # Versões
 
@@ -10,4 +11,4 @@ Adicionado: 2026-12-16
 
 # Links
 
-- 
+- [[Isaías 43 14]]
