@@ -15,13 +15,8 @@ Links Completos: true
 
 ## Hebraico
 
-[bə·rê·šîṯ] | [[H7225 רֵאשִׁית|בְּרֵאשִׁ֖ית]] | No princípio
-[bā·rā] | [בָּרָ֣א](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH1254) | criou
-[’ĕ·lō·hîm] | [אֱלֹהִ֑ים](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH430) | Deus
-[’êṯ] | [אֵ֥ת](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH853) | o
-[haš·šā·ma·yim] | [הַשָּׁמַ֖יִם](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH8064) | os céus
-[wə·’êṯ] | [וְאֵ֥ת](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH853) | e
-[hā·’ā·reṣ] | [הָאָֽרֶץ](https://search.nepebrasil.org/interlinear/?livro=1&chapter=1&verse=1#strongH776) | a terra
+> [!quote] Gênesis 1:1
+> [[H7225 רֵאשִׁית|בְּרֵאשִׁ֖ית]] [[H1254 בָּרָא|בָּרָ֣א]] [[H430 אֱלֹהִים|אֱלֹהִ֑ים]] [[H853 אֵת|אֵ֥ת]] [[H8064 שָׁמַיִם|הַשָּׁמַ֖יִם]] [[H853 אֵת|וְאֵ֥ת]] [[H776 אֶרֶץ|הָאָֽרֶץ]]
 
 # Links
 

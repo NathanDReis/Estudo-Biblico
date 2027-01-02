@@ -11,7 +11,8 @@ Links Completos:
 
 ## Original
 
-
+> [!quote] Livro 1:1
+> [[Strong Palavra|Forma no verso]] [[Strong Palavra|Forma no verso]]
 
 # Links
 
